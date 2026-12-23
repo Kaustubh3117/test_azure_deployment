@@ -5,8 +5,8 @@ function App() {
   useEffect(() => {
     const todos = async () => {
       try {
-        // const result = await axios.get("https://todos-be-fhazfmeqa6b2hpgc.westus3-01.azurewebsites.net/")
-        const result = await axios.get("http://localhost:8080/")
+        const result = await axios.get("https://todos-be-fhazfmeqa6b2hpgc.westus3-01.azurewebsites.net/")
+        // const result = await axios.get("http://localhost:8080/")
 
         setTodos(result.data)
       } catch (err) {
