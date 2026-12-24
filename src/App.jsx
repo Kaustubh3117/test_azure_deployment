@@ -18,7 +18,7 @@ function App() {
   }, [])
   return (
     <>
-      <h1>Hello Azure Deployment 02. From backend {todo}</h1>
+      <h1>Hello Azure Deployment 03. From backend {todo}</h1>
     </>
   )
 }
