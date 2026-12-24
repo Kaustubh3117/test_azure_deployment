@@ -5,6 +5,7 @@ on:
     branches: ["main"]
 
 env:
+  ACR_NAME: testdeploymentregistry
   ACR_LOGIN_SERVER: testdeploymentregistry.azurecr.io
   IMAGE_NAME: react-web
   WEBAPP_NAME: test-deployment
